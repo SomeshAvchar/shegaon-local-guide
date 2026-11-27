@@ -1,0 +1,1 @@
+Swad Veg & Nonveg Restaurant: added the owner-provided storefront and interior photos. Both appear in View Photos on the business details page. The storefront photo is used on the listing card.

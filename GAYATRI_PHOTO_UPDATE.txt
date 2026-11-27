@@ -1,0 +1,4 @@
+Gayatri Food Plaza photo update
+- Added the owner-provided business photo at assets/gayatri-food-plaza-real.png
+- Updated the Gayatri Food Plaza listing card to use the supplied photo and BUSINESS PHOTO label.
+- Updated the place record so Details > View photos opens the supplied real business photo.

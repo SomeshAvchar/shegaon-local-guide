@@ -1,0 +1,19 @@
+SHEGAON EATS & STAYS — LISTING AND PHOTO NOTES
+Updated: 27 November 2026
+
+PHOTO LABELS
+- REAL BUSINESS PHOTO: public listing/property/gallery image associated with the named business. External source attribution is recorded in places.js where available.
+- ILLUSTRATIVE PHOTO: a category-relevant illustrative image. It is NOT claimed to show the named business.
+- Every listing card has a unique image URL in this build; no listing-card photo URL is repeated.
+- Homepage hero image and category images were intentionally left unchanged.
+- Photos load from external image hosts and require internet access. Public availability does not automatically grant reuse rights; obtain permission before public/commercial reuse.
+
+BUSINESSES FROM USER'S PDF
+The two supplied PDFs were reviewed. Existing PDF listings include Hotel Grand Sun, Hotel Sharanam, Hotel Golden Palace, Hotel Krushnakunj Guest House, Shri Gajanan Guest House, Bhakta Niwas locations, One Roof Cafe & Kitchen, Cafe A Square, Gayatri Food Plaza, The Gapshap Cafe, South Story, T.R. Sharma Shegaon Kachori, Gagan's Shegaon Kachori, MR Sharma Shegaon Kachori, Shegaon Kachori Centre and Original Shegaon Kachori Centre.
+The PDF states that ratings are Google Maps ratings and that timings/phone numbers can change. Check current details before publishing.
+
+ADDITIONAL PUBLIC DIRECTORY DISCOVERIES
+Additional entries include Hotel Gurukrupa, Hotel Vishwas, Hotel Nandan, Hotel Suvidha, Hotel Anand Residency, Hotel Rasika Inn, Anand Vihar Bhojnalaya, Vishnuji Ki Rasoi, Shree Ganesh Bhojnalay, Veg Culture, Four Seasons Restaurant, Al Aziz, Parnakuti Veg Plaza, Sukh Sagar Veg Restaurant, Athavan Garden Restaurant, Gokul Veg Plaza, Dindi The Book Cafe, Cafe Old Town, Amul Icecream Parlour, Vaibhavshali Icecream Parlour and Naadbramha Idli.
+Some of these have only broad/partial address details and no phone number. They are marked as public directory listings; verify with the business before treating details as final.
+
+ADDITIONAL ENTRIES FROM THE SUPPLIED PDF ADDED TO THE SITE: Shri Gajanan Guest House, the Bhakta Niwas accommodation entries, One Roof Cafe & Kitchen, MR Sharma Shegaon Kachori and Shegaon Kachori Centre.

@@ -1,0 +1,9 @@
+GITHUB PAGES QUICK CHECK
+========================
+- Upload the contents of this extracted folder to the repository root, not the enclosing ZIP folder.
+- Keep assets/ beside index.html.
+- Keep assets/v2/, assets/illustrative/ and assets/food/ inside assets/.
+- Do not rename image files or change letter case.
+- The package uses local images; homepage image hotlinks were removed.
+- Supabase config was preserved unchanged.
+- See README.txt for backend limitations: some admin/business-request functions still use localStorage and are demo-only.

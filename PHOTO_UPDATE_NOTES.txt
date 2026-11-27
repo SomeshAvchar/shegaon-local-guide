@@ -1,0 +1,5 @@
+PHOTO UPDATE v2 (28 Nov 2026)
+All 60 listing cards (hotels, guest houses, restaurants, cafes, kachori stalls, sweets) use a separate image file, assets/v2/<placeid>.jpg (sweets keep their own distinct files). No file is repeated and no two photos are near-identical.
+Because only a few base photos were available, each listing gets a different crop, zoom, mirror and colour tone of a matching base scene (e.g. kachori close-up, chutney side, full plate). These are illustrative images, not photos of the real businesses.
+If the old photos still show, hard refresh (Ctrl+Shift+R) or clear cache.
+To use real/different photos, replace the matching file in assets/v2/ with a new .jpg of the same name.

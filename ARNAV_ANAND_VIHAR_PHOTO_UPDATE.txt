@@ -1,0 +1,10 @@
+PHOTO UPDATE
+
+Arnav Food & Ice Cream:
+- Added the owner-provided storefront/interior photo as the listing cover and View Photos gallery image.
+
+Anand Vihar Bhojnalaya:
+- Added both owner-provided photos to the listing gallery.
+- The first Anand Vihar photo is the gallery cover; the second is an additional gallery photo.
+
+All previous website pages, admin features, and previously added business photos are retained.

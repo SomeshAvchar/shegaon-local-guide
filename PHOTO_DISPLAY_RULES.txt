@@ -1,0 +1,5 @@
+PHOTO DISPLAY RULES
+
+All 60 listing cards use unique illustrative photographs selected to match their category: hotels/guest houses show accommodation interiors, restaurants show prepared meals, cafes show cafe/coffee scenes, street-food listings show snack/fast-food images, and sweet shops show desserts. No listing image URL is repeated. These are illustrative stock photographs, not photos of the named Shegaon businesses. Each listing should display the ILLUSTRATIVE PHOTO label. Actual business photos belong only in the View Photos gallery when supplied/verified; if none exist, show: “Real photo is not available.”
+
+Images are remotely hosted by Unsplash and therefore require an internet connection. External image hosting can change or fail; a local/offline photo pack would be needed for guaranteed loading.

@@ -1,0 +1,6 @@
+PHOTO UPDATE
+
+South Story (place20): added the owner-provided storefront photo.
+Annapurna Veg Plaza & Hotel Nakshtra Inn (place21): added the owner-provided hotel exterior photo.
+
+Both photos are used as the homepage listing cover and in each business View Photos gallery.
